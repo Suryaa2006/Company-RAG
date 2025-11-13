@@ -1,0 +1,5 @@
+{
+  "name": "Company RAG",
+  "description": "A RAG-powered assistant for company document search and Q&A. Upload your documents and ask questions to get concise, source-cited answers directly from your company's knowledge base.",
+  "requestFramePermissions": []
+}
